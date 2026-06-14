@@ -91,8 +91,7 @@ export default function HeroSection() {
               <img
                 src="/images/real/hero_chart.jpg"
                 alt="NinjaTrader chart showing E-mini S&P 500 futures analysis"
-                className="w-full rounded"
-                style={{ aspectRatio: '4/3', objectFit: 'cover' }}
+                className="w-full h-auto rounded"
               />
             </div>
             <p className="font-mono text-[10px] text-[#444] mt-2 tracking-wide">
